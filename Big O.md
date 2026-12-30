@@ -16,6 +16,12 @@ A reference guide and code repository demonstrating time and space complexity ac
 
 ---
 
+<img width="627" height="373" alt="Screenshot 2026-12-30 at 12 57 25 PM" src="https://github.com/user-attachments/assets/ac508372-0400-408c-aa30-609a71705fbf" />
+
+*Adapted from Tarry Singh, ["The Big O notation and its significance in LLMs,"](https://linkedin.com) LinkedIn (Dec 20, 2024).*
+
+
+
 ## **Code Examples (C++)**
 
 ### **O(1) — Constant Time**
